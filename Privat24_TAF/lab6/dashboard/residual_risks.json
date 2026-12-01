@@ -1,0 +1,37 @@
+{
+    "scale": {
+        "probability": "1-5",
+        "impact": "1-5",
+        "formula": "Risk = Probability * Impact",
+        "levels": {
+            "LOW": "1-4",
+            "MODERATE": "5-9",
+            "HIGH": "10-16",
+            "CRITICAL": "17-25"
+        }
+    },
+    "risks": [
+        {
+            "id": "D-09",
+            "description": "Potential duplicate transfer submission due to missing duplicate-request protection",
+            "probability": 3,
+            "impact": 4,
+            "mitigation": "Implement duplicate submission protection and verify with automated tests"
+        },
+        {
+            "id": "D-10",
+            "description": "Incorrect operation state displayed after scenario completion",
+            "probability": 2,
+            "impact": 3,
+            "mitigation": "Verify operation state transitions and add regression tests"
+        },
+        {
+            "id": "R-07",
+            "description": "Uncertainty about the actual severity of the open duplicate-submission issue",
+            "probability": 3,
+            "impact": 3,
+            "mitigation": "Perform impact analysis and confirm defect severity"
+        }
+    ],
+    "note": "Probability and impact values are expert educational estimates, not measured production risk values."
+}

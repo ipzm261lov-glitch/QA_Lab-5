@@ -1,0 +1,94 @@
+{
+    "defects": [
+        {
+            "id": "D-01",
+            "description": "Incorrect message displayed for invalid credentials",
+            "trigger": "Coverage",
+            "type": "Checking",
+            "target": "Code",
+            "qualifier": "Incorrect",
+            "status": "Closed"
+        },
+        {
+            "id": "D-02",
+            "description": "Missing access check for unauthenticated Dashboard access",
+            "trigger": "Coverage",
+            "type": "Checking",
+            "target": "Code",
+            "qualifier": "Missing",
+            "status": "Closed"
+        },
+        {
+            "id": "D-03",
+            "description": "Missing validation for zero and negative transfer amounts",
+            "trigger": "Boundary Condition",
+            "type": "Algorithm",
+            "target": "Code",
+            "qualifier": "Missing",
+            "status": "Closed"
+        },
+        {
+            "id": "D-04",
+            "description": "Incorrect account balance display format",
+            "trigger": "Interaction",
+            "type": "Interface",
+            "target": "Code",
+            "qualifier": "Incorrect",
+            "status": "Closed"
+        },
+        {
+            "id": "D-05",
+            "description": "Recipient data not preserved when opening transfer form",
+            "trigger": "Sequence",
+            "type": "Interface",
+            "target": "Code",
+            "qualifier": "Missing",
+            "status": "Closed"
+        },
+        {
+            "id": "D-06",
+            "description": "Incorrect test data configuration for negative authentication",
+            "trigger": "Configuration",
+            "type": "Data",
+            "target": "Data",
+            "qualifier": "Incorrect",
+            "status": "Closed"
+        },
+        {
+            "id": "D-07",
+            "description": "Incorrect insufficient-funds validation at balance boundary",
+            "trigger": "Boundary Condition",
+            "type": "Algorithm",
+            "target": "Code",
+            "qualifier": "Incorrect",
+            "status": "Closed"
+        },
+        {
+            "id": "D-08",
+            "description": "Incorrect confirmation button state after reopening transfer form",
+            "trigger": "Sequence",
+            "type": "Interface",
+            "target": "Code",
+            "qualifier": "Incorrect",
+            "status": "Closed"
+        },
+        {
+            "id": "D-09",
+            "description": "Missing protection against duplicate transfer submission",
+            "trigger": "Coverage",
+            "type": "Checking",
+            "target": "Code",
+            "qualifier": "Missing",
+            "status": "Open"
+        },
+        {
+            "id": "D-10",
+            "description": "Incorrect operation state displayed after scenario completion",
+            "trigger": "Interaction",
+            "type": "Interface",
+            "target": "Code",
+            "qualifier": "Incorrect",
+            "status": "Escaped"
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+{
+    "project": "Privat24 TAF — Lab 6",
+    "iteration": "I3",
+    "scope": {
+        "requirements_covered": 8,
+        "requirements_total": 8,
+        "status": "GREEN"
+    },
+    "testing": {
+        "tests_planned": 16,
+        "tests_executed": 16,
+        "tests_passed": 14,
+        "tests_failed": 2,
+        "pass_rate": 87.5
+    },
+    "defects": {
+        "total": 10,
+        "closed": 8,
+        "open": 1,
+        "escaped": 1,
+        "status": "AMBER"
+    },
+    "risks": {
+        "covered": 6,
+        "total": 6,
+        "coverage": 100.0,
+        "status": "GREEN"
+    },
+    "schedule": {
+        "iterations_planned": 3,
+        "iterations_completed": 3,
+        "status": "GREEN"
+    },
+    "dashboard_status": {
+        "scope_coverage": "GREEN",
+        "defect_status": "AMBER",
+        "schedule_and_risks": "AMBER"
+    },
+    "recommendation": "CONDITIONAL GO",
+    "note": "Educational model. Metrics and defect data are illustrative, not verified production measurements."
+}

@@ -1,0 +1,36 @@
+{
+    "currency": "UAH",
+    "note": "Educational estimates, not actual project expenses.",
+    "categories": [
+        {
+            "name": "Prevention",
+            "items": [
+                {"description": "Test planning and requirements analysis", "cost": 1200},
+                {"description": "Test design and risk analysis", "cost": 800},
+                {"description": "Preparation of test scenarios", "cost": 600}
+            ]
+        },
+        {
+            "name": "Appraisal",
+            "items": [
+                {"description": "Automated test execution", "cost": 1000},
+                {"description": "Manual testing and verification", "cost": 700},
+                {"description": "Defect analysis and reporting", "cost": 500}
+            ]
+        },
+        {
+            "name": "Internal Failure",
+            "items": [
+                {"description": "Correction of defects before release", "cost": 1500},
+                {"description": "Regression testing after fixes", "cost": 700}
+            ]
+        },
+        {
+            "name": "External Failure",
+            "items": [
+                {"description": "Analysis of escaped defect", "cost": 900},
+                {"description": "Post-release correction and verification", "cost": 1100}
+            ]
+        }
+    ]
+}

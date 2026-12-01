@@ -1,0 +1,34 @@
+{
+    "analyses": [
+        {
+            "defect_id": "D-02",
+            "title": "Missing access check for unauthenticated Dashboard access",
+            "method": "5 Why",
+            "whys": [
+                "Why could an unauthenticated user access the Dashboard? Because the Dashboard route did not enforce an authentication check.",
+                "Why was the authentication check missing? Because access protection was not consistently applied to the route.",
+                "Why was protection not applied consistently? Because route-level access control was not included in the implementation checklist.",
+                "Why was it absent from the checklist? Because security requirements were not translated into explicit route verification scenarios.",
+                "Why were the scenarios incomplete? Because the test design did not include direct access to protected routes without authentication."
+            ],
+            "root_cause": "Incomplete translation of authentication requirements into implementation checks and negative test scenarios.",
+            "corrective_action": "Apply an authentication guard to protected routes and add automated tests for direct unauthenticated access.",
+            "preventive_action": "Include access-control checks in the requirements traceability matrix and regression test suite."
+        },
+        {
+            "defect_id": "D-03",
+            "title": "Missing validation for zero and negative transfer amounts",
+            "method": "5 Why",
+            "whys": [
+                "Why could a zero or negative transfer amount be submitted? Because the amount validation did not reject these values.",
+                "Why did validation not reject them? Because it checked the input format but not the permitted numeric range.",
+                "Why was the permitted range not checked? Because boundary conditions were not fully specified in the validation logic.",
+                "Why were boundary conditions not fully specified? Because test scenarios did not cover zero and negative values.",
+                "Why were these scenarios absent? Because the test design did not include a complete boundary-value analysis."
+            ],
+            "root_cause": "Incomplete boundary-value analysis and insufficient specification of transfer amount validation rules.",
+            "corrective_action": "Validate that the transfer amount is greater than zero and add tests for zero, negative, and boundary values.",
+            "preventive_action": "Use boundary-value analysis when designing test cases for numeric input fields."
+        }
+    ]
+}

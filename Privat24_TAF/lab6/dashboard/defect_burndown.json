@@ -1,0 +1,20 @@
+{
+    "iterations": [
+        {
+            "name": "I1",
+            "found_cumulative": 5,
+            "closed_cumulative": 3
+        },
+        {
+            "name": "I2",
+            "found_cumulative": 8,
+            "closed_cumulative": 6
+        },
+        {
+            "name": "I3",
+            "found_cumulative": 10,
+            "closed_cumulative": 8
+        }
+    ],
+    "note": "Educational cumulative defect data."
+}

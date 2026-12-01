@@ -1,0 +1,48 @@
+{
+    "criteria": [
+        {
+            "name": "Requirements Coverage",
+            "target": "100%",
+            "actual": "100%",
+            "status": "MET"
+        },
+        {
+            "name": "Test Execution Rate",
+            "target": "100%",
+            "actual": "100%",
+            "status": "MET"
+        },
+        {
+            "name": "Test Pass Rate",
+            "target": ">= 90%",
+            "actual": "87.5%",
+            "status": "UNMET"
+        },
+        {
+            "name": "Risk Coverage",
+            "target": "100%",
+            "actual": "100%",
+            "status": "MET"
+        },
+        {
+            "name": "Pre-release Defect Closure",
+            "target": "100%",
+            "actual": "88.9%",
+            "status": "UNMET"
+        },
+        {
+            "name": "No Open Critical Defects",
+            "target": "No open critical defects",
+            "actual": "Severity not confirmed",
+            "status": "UNMET"
+        },
+        {
+            "name": "No Escaped Defects",
+            "target": "0",
+            "actual": "1",
+            "status": "UNMET"
+        }
+    ],
+    "recommendation": "CONDITIONAL GO",
+    "note": "Educational assessment model. Values are illustrative and are not verified production measurements."
+}

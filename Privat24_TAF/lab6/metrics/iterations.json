@@ -1,0 +1,49 @@
+﻿{
+    "iterations": [
+        {
+            "name": "I1",
+            "requirements_covered": 5,
+            "requirements_total": 8,
+            "risks_covered": 3,
+            "risks_total": 6,
+            "new_defects": 5,
+            "kloc": 1.2,
+            "pre_release_defects": 4,
+            "all_known_defects": 5,
+            "fixed_and_retested": 3,
+            "tests_executed": 6,
+            "tests_planned": 8,
+            "tests_passed": 5
+        },
+        {
+            "name": "I2",
+            "requirements_covered": 7,
+            "requirements_total": 8,
+            "risks_covered": 5,
+            "risks_total": 6,
+            "new_defects": 3,
+            "kloc": 1.2,
+            "pre_release_defects": 7,
+            "all_known_defects": 8,
+            "fixed_and_retested": 6,
+            "tests_executed": 11,
+            "tests_planned": 12,
+            "tests_passed": 9
+        },
+        {
+            "name": "I3",
+            "requirements_covered": 8,
+            "requirements_total": 8,
+            "risks_covered": 6,
+            "risks_total": 6,
+            "new_defects": 2,
+            "kloc": 1.2,
+            "pre_release_defects": 9,
+            "all_known_defects": 10,
+            "fixed_and_retested": 8,
+            "tests_executed": 16,
+            "tests_planned": 16,
+            "tests_passed": 14
+        }
+    ]
+}
