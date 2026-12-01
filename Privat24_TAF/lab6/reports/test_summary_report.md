@@ -1,4 +1,4 @@
-﻿# TEST SUMMARY REPORT
+# TEST SUMMARY REPORT
 
 ## Privat24 TAF — Lab 6
 
@@ -160,21 +160,21 @@ The report distinguishes the actual Lab 5 baseline result
 
 ### 7.10. Recorded Results of the Final Verification
 
-The following results were recorded during the control execution:
+The final verification was performed after completing the implementation of all Lab 6 analytical modules.
+
+The following results were recorded:
 
 | Module | Observed result |
 |---|---|
+| Metrics | All three iterations calculated successfully |
+| Metrics Calculator Tests | 1 passed |
+| ODC Analysis | 10 modeled defects classified |
+| Root Cause Analysis | 2 analyses completed using the 5 Why method |
 | Cost of Quality | Total estimated CoQ: 9,000 UAH |
 | Executive Dashboard | CONDITIONAL GO; 8/8 requirements; 16/16 tests executed; 14 passed; 2 failed |
+| Risk Coverage | 6/6 risks covered (100%) |
 | Defect Burn-down | I1: 2 remaining; I2: 2 remaining; I3: 2 remaining |
-| Lab 5 Regression Tests | 3 passed in 29.92 seconds |
+| Residual Risk Analysis | 1 HIGH and 2 MODERATE risks identified |
+| Lab 5 Regression Tests | 3 passed in 29.64 seconds |
 
-Verification note:
-
-During the Executive Dashboard execution, the RISK COVERAGE
-and NOTE sections displayed no values. These output fields
-require additional inspection before the dashboard can be
-considered fully verified.
-
-The recorded Cost of Quality values are educational estimates,
-not actual project expenses.
+All seven Lab 6 analytical modules completed execution without errors.
