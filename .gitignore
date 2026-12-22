@@ -1,4 +1,7 @@
-
-# Python cache
 __pycache__/
 *.py[cod]
+.pytest_cache/
+venv/
+Privat24_TAF/screenshots/
+Privat24_TAF/reports/
+Privat24_TAF/simulator.log
