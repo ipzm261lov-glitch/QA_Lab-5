@@ -1,0 +1,15 @@
+@startuml
+[*] --> Draft
+Draft --> Pending : SubmitOrder
+Pending --> Paid : PaymentReceived [paymentValid]
+Pending --> Cancelled : CancelByUser
+Pending --> Cancelled : PaymentFailed [timeoutOrDeclined]
+Paid --> Shipped : DispatchGoods
+Paid --> Cancelled : RefundApproved [beforeDispatch]
+Shipped --> Delivered : ConfirmDelivery
+Shipped --> Cancelled : ShipmentLost [refundIssued]
+Delivered --> Returned : RequestReturn [within14Days]
+Returned --> Cancelled : RefundApproved
+Cancelled --> [*]
+Delivered --> [*]
+@enduml

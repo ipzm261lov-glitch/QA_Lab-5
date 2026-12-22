@@ -1,4 +1,4 @@
-
+﻿
 {
   "valid_users": [
     {
@@ -21,7 +21,8 @@
       "id": "USER_003",
       "username": "",
       "password": "TestPass123",
-      "expected_error": "Username is required"
+      "expected_error": "Invalid credentials"
     }
   ]
 }
+

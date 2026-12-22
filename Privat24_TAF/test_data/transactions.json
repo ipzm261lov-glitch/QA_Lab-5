@@ -1,4 +1,3 @@
-
 {
   "valid_transactions": [
     {
@@ -12,9 +11,9 @@
   "invalid_transactions": [
     {
       "id": "TR_002",
-      "recipient": "INVALID_CARD",
+      "recipient": "",
       "amount": 100,
-      "description": "Invalid recipient",
+      "description": "Empty recipient",
       "expected_status": "error"
     }
   ],

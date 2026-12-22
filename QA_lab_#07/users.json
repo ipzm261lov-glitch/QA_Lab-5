@@ -1,0 +1,82 @@
+[
+  {
+    "userId": "653506d2-0153-4aa4-9fd5-40c20228e7bf",
+    "fullName": "Олександр Коваленко",
+    "email": "oleksandr.kovalenko@example-test.com",
+    "dateOfBirth": "2008-12-21",
+    "accountBalance": 0.0,
+    "status": "Active"
+  },
+  {
+    "userId": "fed05809-314a-43e2-8538-d26844edb127",
+    "fullName": "Марія Шевченко",
+    "email": "maria.shevchenko@example-test.com",
+    "dateOfBirth": "1961-12-21",
+    "accountBalance": 10000.0,
+    "status": "Pending"
+  },
+  {
+    "userId": "aa853cc3-9634-4370-b613-83f9fdf3dd7d",
+    "fullName": "Андрій Бондаренко",
+    "email": "andrii.bondarenko@example-test.com",
+    "dateOfBirth": "1995-12-21",
+    "accountBalance": 2450.75,
+    "status": "Blocked"
+  },
+  {
+    "userId": "6f130a66-5352-4809-8c0b-0a27528d2eab",
+    "fullName": "Олена Мельник",
+    "email": "olena.melnyk@example-test.com",
+    "dateOfBirth": "1988-12-21",
+    "accountBalance": 5120.0,
+    "status": "Active"
+  },
+  {
+    "userId": "6bad3616-9376-441e-b426-3fe214e813c9",
+    "fullName": "Дмитро Ткаченко",
+    "email": "dmytro.tkachenko@example-test.com",
+    "dateOfBirth": "2000-12-21",
+    "accountBalance": 15.5,
+    "status": "Active"
+  },
+  {
+    "userId": "b5ec2101-4d65-489d-9c9f-d6ecc8722e6d",
+    "fullName": "Ірина Кравченко",
+    "email": "iryna.kravchenko@example-test.com",
+    "dateOfBirth": "1974-12-21",
+    "accountBalance": 8999.99,
+    "status": "Pending"
+  },
+  {
+    "userId": "d8362b49-64ae-49bc-acc3-5d321a3a9429",
+    "fullName": "Сергій Поліщук",
+    "email": "serhii.polishchuk@example-test.com",
+    "dateOfBirth": "1991-12-21",
+    "accountBalance": 320.4,
+    "status": "Active"
+  },
+  {
+    "userId": "aaf568e5-6922-49a9-9d8a-e387cc3a3f37",
+    "fullName": "Наталія Олійник",
+    "email": "nataliia.oliinyk@example-test.com",
+    "dateOfBirth": "1982-12-21",
+    "accountBalance": 7640.1,
+    "status": "Blocked"
+  },
+  {
+    "userId": "517f9d9e-d586-48b9-b1f7-6f30b34da42f",
+    "fullName": "Максим Мороз",
+    "email": "maksym.moroz@example-test.com",
+    "dateOfBirth": "2004-12-21",
+    "accountBalance": 1250.25,
+    "status": "Active"
+  },
+  {
+    "userId": "54b213fe-5dde-4789-8eba-99e72317efeb",
+    "fullName": "Тетяна Савченко",
+    "email": "tetiana.savchenko@example-test.com",
+    "dateOfBirth": "1968-12-21",
+    "accountBalance": 4300.8,
+    "status": "Pending"
+  }
+]
