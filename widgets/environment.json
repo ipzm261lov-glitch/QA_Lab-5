@@ -1,1 +1,1 @@
-[]
+[{"values":["Ubuntu Latest"],"name":"OS"},{"values":["3.12"],"name":"Python"},{"values":["Chrome (Headless)"],"name":"Browser"},{"values":["http://127.0.0.1:8000"],"name":"BaseURL"},{"values":["lab-7"],"name":"Branch"},{"values":["5"],"name":"RunNumber"}]
