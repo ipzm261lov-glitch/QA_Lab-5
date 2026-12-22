@@ -1,4 +1,78 @@
-- name: Add Allure Environment info
+name: Privat24 TAF CI
+
+on:
+  push:
+    branches: [ main, master, lab-7 ]
+  pull_request:
+    branches: [ main, master, lab-7 ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: Privat24_TAF
+
+    env:
+      BASE_URL: http://127.0.0.1:8000
+      BROWSER: chrome
+      HEADLESS: "true"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: Privat24_TAF/requirements.txt
+
+      - name: Set up Chrome
+        uses: browser-actions/setup-chrome@v1
+        with:
+          chrome-version: stable
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Start Flask simulator
+        run: |
+          nohup python simulator/app.py > simulator.log 2>&1 &
+          for i in {1..30}; do
+            if curl -sf http://127.0.0.1:8000/login > /dev/null; then
+              echo "Simulator is up!"
+              exit 0
+            fi
+            sleep 1
+          done
+          echo "Simulator failed to start:"
+          cat simulator.log
+          exit 1
+
+      - name: Run pytest
+        run: pytest --alluredir=reports/allure-results
+
+      - name: Upload screenshots and Allure results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-artifacts
+          path: |
+            Privat24_TAF/screenshots/
+            Privat24_TAF/reports/allure-results/
+            Privat24_TAF/simulator.log
+          if-no-files-found: ignore
+
+      - name: Add Allure Environment info
         if: always()
         working-directory: .
         run: |
